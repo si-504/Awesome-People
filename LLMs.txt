@@ -1,0 +1,4 @@
+LLMs are awesome because it reduced the difficulty for students to self study. I was a chemistry major and I usually had difficult time finding my professor
+to ask questions. The language barrier was also a problem when I try to study some senior chemistry courses. The endless new terminology always caused me 
+to spend more time on learning the new concepts. However, as the LLM evolved and produced fewer hallucinations, I was able to figure out every single concept
+that I did not understand.
